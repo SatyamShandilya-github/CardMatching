@@ -15,7 +15,7 @@ public class Matchcards {
             this.icon = icon;
         }
     }
-
+// List of card types (Pairs will be created) 
     String[] cardNames = {
             "darkness","double","fairy","fighting","fire",
             "grass","lightning","metal","psychic","water"
@@ -26,8 +26,8 @@ public class Matchcards {
 
     ArrayList<Card> cards;
     ArrayList<JButton> buttons;
-
-    JFrame frame = new JFrame("Memory Game 🧠");
+// Main UI Components 
+    JFrame frame = new JFrame("Memory Game");
     JLabel status = new JLabel("Moves: 0", JLabel.CENTER);
     JPanel boardPanel = new JPanel();
     JButton restartBtn = new JButton("Restart");
